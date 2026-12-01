@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.DS_Store
+*.pyc
+pump_dev/
+pump_dataset/
+sample_source/
+*.csv
